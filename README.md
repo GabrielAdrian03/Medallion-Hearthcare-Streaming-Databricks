@@ -32,13 +32,14 @@ Detalle de Capas
 
 📂 Estructura del Repositorio
 
-• notebooks/01_bronze_ingestion.ipynb: Configuración de rutas, esquema explícito e ingesta streaming con Auto Loader.
-• notebooks/02_silver_transformation.ipynb: Carga de catálogo dimensional, reglas de calidad, deduplicación y Stream-Static Join.
-• notebooks/03_gold_streaming_alerts.ipynb: Agregaciones temporales con watermarking, lógica de alertas y consultas analíticas finales.
+Se basa en un archivo Trabajo de Archivos Medicos.ipynb que contiene las siguientes instrucciones:
+• Configuración de rutas, esquema explícito e ingesta streaming con Auto Loader.
+• Carga de catálogo dimensional, reglas de calidad, deduplicación y Stream-Static Join.
+• Agregaciones temporales con watermarking, lógica de alertas y consultas analíticas finales.
 
 🚀 Cómo reproducir este proyecto
 
 1. Descargar los archivos chartevents.csv.gz y d_items.csv.gz desde PhysioNet MIMIC-IV Clinical Database Demo.
 2. Crear un Unity Catalog Volume en Databricks (/Volumes/workspace/default/landing_zona_medica/).
 3. Subir d_items.csv a la raíz del volumen y los lotes de chartevents.csv dentro de la subcarpeta /stream_input/.
-4. Ejecutar los notebooks en orden secuencial (01 -> 02 -> 03).
+4. Ejecutar la notebook.
