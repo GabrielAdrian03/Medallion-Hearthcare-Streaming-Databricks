@@ -43,3 +43,11 @@ Se basa en un archivo Trabajo de Archivos Medicos.ipynb que contiene las siguien
 2. Crear un Unity Catalog Volume en Databricks (/Volumes/workspace/default/landing_zona_medica/).
 3. Subir d_items.csv a la raíz del volumen y los lotes de chartevents.csv dentro de la subcarpeta /stream_input/.
 4. Ejecutar la notebook.
+
+## Evidencia y Linaje de Datos
+
+###Linaje de Datos (Unity Catalog)
+![Linaje de datos](images/gold_vitals_window_metrics_lineage_graph.png)
+
+###Monitoreo de Signos Vitalies y Alertas (Capa Gold)
+![Resultados Capa Gold](images/Delta tables.png)
